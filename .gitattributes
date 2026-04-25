@@ -1,0 +1,18 @@
+# Default: tüm metin dosyaları LF ile normalize edilsin
+* text=auto eol=lf
+
+# Windows-specific: batch ve powershell dosyaları CRLF kullanır
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Binary dosyalar
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+*.pdf binary
+*.zip binary
